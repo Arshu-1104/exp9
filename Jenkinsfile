@@ -25,11 +25,5 @@ pipeline {
                 sh 'mvn test -Dmaven.test.failure.ignore=true' 
             }
         }
-        stage('Show Branch') {
-
-            steps {
-                sh 'cat branch.txt'
-            }
-        }
     }
 }
