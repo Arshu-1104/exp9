@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: params.BRANCH_NAME, url: 'https://github.com/parnikanag/parameterized-build'
+                git branch: params.BRANCH_NAME, url: 'https://github.com/Arshu-1104/exp9.git'
             }
         }
         stage('Build') {
